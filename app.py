@@ -6,7 +6,7 @@ app = Flask(__name__)
 
 @app.route('/save', methods=['POST'])
 def save_data():
-    """Saves JSON data to '[username+application_name].txt'."""
+    """Saves JSON data to <username>_<application_name>.txt'."""
     payload = request.get_json(silent=True) or {}
 
     username = payload.get("username")
