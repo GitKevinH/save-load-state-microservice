@@ -44,5 +44,4 @@ def load_data():
     filepath = Path(f"{username}_{application_name}.txt")
     file_data = filepath.read_text(encoding="utf-8").replace("\n", "")
 
-    # Returns a json of the data from the file
     return jsonify(file_data)
